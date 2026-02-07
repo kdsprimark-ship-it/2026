@@ -1,0 +1,7 @@
+{
+  "name": "Inventory Pro Max",
+  "description": "A high-end, feature-rich inventory and billing management system with automated rate calculation, depot distribution analyzer, and customizable themes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
